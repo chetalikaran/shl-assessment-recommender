@@ -130,3 +130,13 @@ Artificial Intelligence & Data Science
 GitHub: https://github.com/chetalikaran
 
 LinkedIn: https://www.linkedin.com/in/chetalikaran/
+
+
+
+## Dataset
+
+This project uses a structured assessment catalog that was provided as part of a technical assignment.
+
+The dataset contains assessment metadata used for matching job requirements with relevant assessments.
+
+The recommendation system and retrieval pipeline were designed and implemented independently using this dataset.
